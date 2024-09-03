@@ -12,7 +12,7 @@
 - 일시: 24.08 ~ 24.09
 1. 스프링의 event, publisher, listener 도입
 2. 디자인 재설계
-event 수신 -> navigator -> page -> 전략 -> ui 위임 -> (중재자 - 비즈니스 로직 처리), (publisher -> event 발행)
+<br> event 수신 -> navigator -> page -> 전략 -> ui 위임 -> (중재자 - 비즈니스 로직 처리), (publisher -> event 발행)
 
 ### 결과
 - 순환 참조 설계를 이벤트 도입으로 유연하게 개선
