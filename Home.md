@@ -15,7 +15,7 @@
 - [x] 동적 화면 변경을 위한 '프레젠테이션 계층 design ‐ 전략' [[go!|02_008. 프레젠테이션 계층 design ‐ 전략]]
 - [x] 역할과 알고리즘을 명확히 한 '프레젠테이션 계층 design ‐ 템플릿 메서드' [[go!|02_009. 프레젠테이션 계층 design ‐ 템플릿 메서드]]
 - [x] 순환 참조를 끊기 위한 '프레젠테이션 계층 design ‐ 이벤트' [[go!|02_010. 프레젠테이션 계층 design ‐ 이벤트]]
-- [x] 확장에 따른 'Modular Architecture 도입' [[go!|02_011. Modular Architecture 도입]]
+- [x] 확장에 따른 'Modular Architecture 도입' [[go!|02_011. Modular Architecture 도입]] (24.09)
 #### Domain-Log 
 #### Domain-Resource
 #### Domain-Test
