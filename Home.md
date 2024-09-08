@@ -16,9 +16,14 @@
 - [x] 역할과 알고리즘을 명확히 한 '프레젠테이션 계층 design ‐ 템플릿 메서드' [[go!|02_009. 프레젠테이션 계층 design ‐ 템플릿 메서드]]
 - [x] 순환 참조를 끊기 위한 '프레젠테이션 계층 design ‐ 이벤트' [[go!|02_010. 프레젠테이션 계층 design ‐ 이벤트]]
 - [x] 확장에 따른 'Modular Architecture 도입' [[go!|02_011. Modular Architecture 도입]] (24.09)
+
 #### Domain-Log 
+
 #### Domain-Resource
+- [ ] RSocket으로 전송받은 CPU 데이터 DTO 디코딩
+
 #### Domain-Test
+- [ ] 홈 화면에서 부하테스트 요청하는 페이지 작성 (24.09.08. ~ )
 - [ ] 계층 분리하여 정리 
 - [ ] Spring DI, IoC 적용하여 정리
 - [ ] 부하테스트 병렬 프로그래밍 개선
