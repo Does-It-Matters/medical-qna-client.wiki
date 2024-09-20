@@ -20,7 +20,7 @@
 #### Domain-Log 
 
 #### Domain-Resource
-- [ ] RSocket으로 전송받은 CPU 데이터 DTO 디코딩
+- [ ] RSocket으로 전송받은 CPU 데이터 DTO 디코딩 [[go!|02_013. RSocket으로 전송받은 CPU 데이터 DTO 디코딩]] (24.09.20. ~ )
 
 #### Domain-Test
 - [x] 홈 화면에서 부하테스트 요청하는 페이지 작성 [[go!|02_012. 홈 화면에서 부하테스트 요청하는 페이지 작성]] (24.09.08.)
