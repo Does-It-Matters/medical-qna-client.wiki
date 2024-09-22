@@ -19,6 +19,7 @@
 
 #### Domain-Log 
 - [ ] Producer, Consumer, Blocking Queue로 로그 처리
+- [ ] 생산자, 소비자 쓰레드 수 조절
 - [ ] 로그 처리에 backpressure 적용
 - [ ] 분산 트레이싱 처리 
 - [ ] 로그 처리 모듈 분리
