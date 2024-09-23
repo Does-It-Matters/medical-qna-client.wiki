@@ -17,19 +17,19 @@
 - [x] 순환 참조를 끊기 위한 '프레젠테이션 계층 design ‐ 이벤트' [[go!|02_010. 프레젠테이션 계층 design ‐ 이벤트]]
 - [x] 확장에 따른 'Modular Architecture 도입' [[go!|02_011. Modular Architecture 도입]] (24.09)
 
-#### Domain-Log 
+#### Domain-Log (24.09.23. 중단)
 - [ ] Producer, Consumer, Blocking Queue로 로그 처리
 - [ ] 생산자, 소비자 쓰레드 수 조절
 - [ ] 로그 처리에 backpressure 적용
 - [ ] 분산 트레이싱 처리 
 - [ ] 로그 처리 모듈 분리
 
-#### Domain-Resource
+#### Domain-Resource (24.09.23. 중단)
 - [x] RSocket으로 전송받은 CPU 데이터 DTO 디코딩 [[go!|02_013. RSocket으로 전송받은 CPU 데이터 DTO 디코딩]] (24.09.20. ~ 24.09.21.)
 - [ ] 경고 알림 구축 
 - [ ] 리소스 모니터링 모듈 분리
 
-#### Domain-Test
+#### Domain-Test (24.09.23. 중단)
 - [x] 홈 화면에서 부하테스트 요청하는 페이지 작성 [[go!|02_012. 홈 화면에서 부하테스트 요청하는 페이지 작성]] (24.09.08.)
 - [x] Smart UI를 계층별로 분리 [[go!|02_014. Smart UI를 계층별로 분리]] (24.09.22.)
 - [ ] HTTP 요청 메서드 별로 분리
